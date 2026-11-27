@@ -90,7 +90,7 @@ Demonstrates exceptional project management efficiency and a drive for continuou
 ---
 ## EDUCATION
 
-### **National Chiao Tung University (now NYCU)** — *Hsinchu, Taiwan*
+### **National Chiao Tung University (now National Chiao Tung University）** — *Hsinchu, Taiwan*
 **Bachelor of Arts in Communication and Technology** | *Sep 2010 – Jun 2014*
 
 ---
