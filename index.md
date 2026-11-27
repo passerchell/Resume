@@ -1,5 +1,5 @@
 ---
-title: Chell (Wei-Ching) Chien | Resume
+title: Chell (Wei-Ching) Chien
 description: Lab Administrative Assistant at IIS, Academia Sinica. B.A. in Communication and Technology, National Chiao Tung University. Learning AWS cloud and data engineering.
 
 ---
