@@ -1,5 +1,5 @@
 ---
-title: 簡瑋靜 Chell Chien｜履歷
+title: 簡瑋靜 Chell Chien
 description: 簡瑋靜（Chell Chien），中研院資訊所行政助理，交大傳播與科技學系畢業，學習 AWS 雲端與資料工程。
 
 ---
